@@ -1,0 +1,24 @@
+{
+  "seed": 42,
+  "class_weights": {
+    "0": 0.6456194764914284,
+    "1": 2.2168033152125477
+  },
+  "thresholds": {
+    "MLP-A": 0.6,
+    "MLP-B": 0.6,
+    "MLP-C": 0.61,
+    "LogReg": 0.62,
+    "RandomForest": 0.5099999999999999,
+    "Persistence": 0.5,
+    "Majority": 0.5
+  },
+  "epochs_trained": {
+    "MLP-A": 28,
+    "MLP-B": 26,
+    "MLP-C": 36
+  },
+  "n_features": 81,
+  "best_ann": "MLP-B",
+  "runtime_sec": 72.0
+}

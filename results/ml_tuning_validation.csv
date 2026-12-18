@@ -1,0 +1,8 @@
+model,param,val_pr_auc
+LogReg,C=0.01,0.6700468688401611
+LogReg,C=0.1,0.6719153695640754
+LogReg,C=1.0,0.6718741778339925
+LogReg,C=10.0,0.6718809707079304
+RandomForest,min_samples_leaf=1,0.6967102797099276
+RandomForest,min_samples_leaf=5,0.697575590309655
+RandomForest,min_samples_leaf=20,0.6865617818478661

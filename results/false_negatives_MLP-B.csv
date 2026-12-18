@@ -1,0 +1,9 @@
+,caught (TP),missed (FN)
+Rainfall,1.800,0.000
+Humidity3pm,77.000,55.000
+Pressure3pm,1010.800,1014.200
+Cloud3pm,8.000,6.000
+Sunshine,3.000,7.300
+WindGustSpeed,46.000,37.000
+RainToday,1.000,0.000
+prob,0.893,0.393
